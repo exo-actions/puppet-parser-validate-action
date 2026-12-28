@@ -17,7 +17,7 @@ RUN apt-get update && \
 
 RUN curl -fsSL https://apt.voxpupuli.org/openvox-keyring.gpg | gpg --batch --yes --dearmor -o /usr/share/keyrings/openvox-keyring.gpg && \
     echo "# Sources for recent versions of puppet" > /etc/apt/sources.list.d/openvox.list && \
-    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/openvox-keyring.gpg] http://apt.voxpupuli.org ubuntu$(lsb_release -r -s) openvox8" >> /etc/apt/sources.list.d/openvox.list && \
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/openvox-keyring.gpg] http://apt.voxpupuli.org ubuntu$(lsb_release -r -s) openvox9" >> /etc/apt/sources.list.d/openvox.list && \
     apt-get update && \
     apt-get install -y --no-install-recommends openvox-agent && \
     rm -rf /var/lib/apt/lists/*
