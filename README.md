@@ -1,5 +1,13 @@
 # GitHub Action for Puppet Parser Validate
 
+> **Deprecated.** This action is no longer maintained. Use the official image instead:
+>
+> ```yaml
+> - uses: docker://voxpupuli/openvoxagent:9.5.0
+>   with:
+>     args: parser validate ./
+> ```
+
 This Action for the [Puppet](https://puppet.com/) configuration management
 system enables you to syntax check your Puppet code.
 
